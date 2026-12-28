@@ -60,3 +60,4 @@ See `docs/tree-sitter-grammar.md` for tree-sitter grammar/build-tooling learning
 - Feature literals may omit the object before `#` (learned 10/3/2026).
 - Tree-sitter corpus tests on Windows require `cl.exe` even when the CLI is installed (learned 8/22/2026).
 - The devcontainer installs the package-pinned `tree-sitter-cli` globally so its command is available in terminals (learned 8/23/2026).
+- The in-project `.venv` can be a Linux devcontainer venv; on Windows set `POETRY_VIRTUALENVS_IN_PROJECT=false` instead of deleting it (learned 12/28/2026).

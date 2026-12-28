@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.1 - 2026-12-28
+
+### Changed
+
+- Require `tree-sitter` 0.27.0 or later, and allow any release below 1.0.0.
+- Raise the minimum versions of `setuptools` (84.2.1), `black` (26.12.0), `pylint` (4.2.1), and `pytest` (9.2.0).
+- Update GitHub Actions: `upload-artifact` to v7, `download-artifact` to v8, `cibuildwheel` to v4.4.0, and `setup-msvc-dev` to v4.1.1 in the Build workflow.
+
 ## 0.3.0 - 2026-10-31
 
 ### Added
