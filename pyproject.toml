@@ -15,7 +15,7 @@ script = "_poetry_build.py"
 
 [project]
 name = "tree-sitter-gosu"
-version = "0.3.0"
+version = "0.3.1"
 description = "A Tree-sitter grammar that parses Gosu, a statically typed, JVM-based general-purpose programming language."
 readme = "README.md"
 license = {file = "LICENSE"}
@@ -25,19 +25,19 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "logenrich (>=1.0.1,<2.0.0)",
-    "tree-sitter (>=0.26.0,<0.27.0)"
+    "tree-sitter (>=0.27.0,<1.0.0)"
 ]
 
 
 [build-system]
-requires = ["poetry-core>=2.0.0,<3.0.0", "setuptools>=84.0.0"]
+requires = ["poetry-core>=2.0.0,<3.0.0", "setuptools>=84.2.1"]
 build-backend = "poetry.core.masonry.api"
 
 [dependency-groups]
 dev = [
-    "black (>=26.5.1,<27.0.0)",
-    "pylint (>=4.0.5,<5.0.0)",
-    "pytest (>=9.0.3,<10.0.0)",
+    "black (>=26.12.0,<27.0.0)",
+    "pylint (>=4.2.1,<5.0.0)",
+    "pytest (>=9.2.0,<10.0.0)",
     "pytest-cov (>=7.1.0,<8.0.0)",
-    "setuptools (>=84.0.0,<85.0.0)",
+    "setuptools (>=84.2.1,<85.0.0)",
 ]
